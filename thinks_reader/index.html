@@ -1,34 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Mockup of `thinks` feed</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>thinks | Short posts that live in a Git repo</title>
+<meta name="description" content="An experiment in using GitHub as a small social network. Posts are lines in a Markdown file, and replies are comments on commits.">
+<link rel="canonical" href="https://matthewdeanmartin.github.io/thinks/">
+<link rel="alternate" type="application/atom+xml" title="Matthew Martin thinks" href="feed.xml">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<meta property="og:title" content="thinks | Short posts that live in a Git repo">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://matthewdeanmartin.github.io/thinks/">
+<meta property="og:description" content="Posts are lines in a Markdown file. Replies are comments on commits.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffc9b5,#2b1026);--ink:light-dark(#3a1230,#ffe9df);--a:light-dark(#a01048,#ff9db8);--paper:light-dark(#fff,#44203c)}
+*,*::before{box-sizing:border-box;min-width:0}
+body{margin:0 auto;padding:0 max(5vw,16px);max-width:1160px;background:var(--bg);color:var(--ink);font:1.06rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:var(--a);font-weight:650;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.94em}
+header{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;padding:1.4rem 0}
+header b{margin-right:auto;font-size:1.2rem}
+main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,6vw,5rem);padding:clamp(1rem,4vw,3rem) 0}
+h1{font-size:clamp(2.3rem,5vw,3.5rem);line-height:1.04;letter-spacing:-.04em;margin:0 0 .5em}
+h2{font-size:1.4rem;margin:2.2rem 0 .5rem}
+p{margin:0 0 1em}
+.feed{list-style:none;margin:0;padding:0 0 0 2.6rem;position:relative}
+.feed::before{content:"";position:absolute;left:.7rem;top:1.6rem;bottom:1.6rem;width:5px;border-radius:3px;background:var(--a)}
+.feed li{position:relative;margin-bottom:1.5rem}
+.feed li::before{content:"";position:absolute;left:-2.6rem;top:1.2rem;width:1.7rem;height:1.7rem;border-radius:50%;border:5px solid var(--a);background:var(--bg)}
+article{background:var(--paper);border-radius:.3rem 1.4rem 1.4rem;padding:1.2rem 1.4rem}
+article p{font-size:1.16rem}
+article img{display:block;max-width:100%;height:auto;border-radius:.7rem;margin-bottom:1rem}
+article footer{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem;font-size:.93rem}
+ol{padding-left:1.3em;margin:0}li{margin-bottom:.4em}
+body>footer{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:1.5rem 0 2.5rem}
+@media(max-width:800px){main{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
-<p>Git histories are showing the comments, not the text, so I guess ideally, I'd force them to be the same.</p>
-<ul>
-    <li><a href="https://github.com/matthewdeanmartin/thinks/commit/1ed7e87f01071ff9660ffcf8946ca0b988826c16">Post
-        comment</a></li>
-</ul>
-
-
-<p>I really need to add an action to this to validate the file (short thinks) and fill in metadata.</p>
-<ul>
-    <li><a href="https://github.com/matthewdeanmartin/thinks/commit/a9f7a8286588d74063d072f5a2996fc480a27957">Post
-        comment</a></li>
-</ul>
-
-<p>This is my first `think`. Please figure out how to reply, re-think, and follow me & aggregate all such similar
-    thinks</p>
-<p>I don't know what I'm doing</p>
-<img alt="I don't know what I'm doing"
-     src="https://i.kym-cdn.com/entries/icons/original/000/008/342/ihave.jpg"
-     height="335px" width="600px"/>
-<ul>
-    <li><a href="https://github.com/matthewdeanmartin/thinks/commit/3cfae3f7edb1e8140df0a6ac5b1926116e6ad42c">Post
-        comment</a></li>
-</ul>
-
-
+<header><b>thinks</b><a href="feed.xml">Atom feed</a><a href="https://github.com/matthewdeanmartin/thinks">GitHub</a></header>
+<main>
+<section>
+<h1>Short posts that live in a Git repo</h1>
+<p>What if you used GitHub as a small social network? Each post, or “think”, is a line in a Markdown file. The commit is its permanent link, and a comment on the commit is a reply.</p>
+<h2>Write your own</h2>
+<ol>
+<li>Create a repo with a file named for the month, such as <code>thinks/2022-10-thinks.md</code>.</li>
+<li>Add a list item at the top and commit it. Use the same words for the commit message.</li>
+<li>Read replies in your GitHub notifications.</li>
+</ol>
+<h2>What works today</h2>
+<p>This page and its feed are built from the Markdown on every push. Following friends, posting from the command line and a combined news feed are still ideas.</p>
+<p><a href="https://github.com/matthewdeanmartin/thinks/blob/main/docs/Usage.md">Read the design notes</a></p>
+</section>
+<section aria-label="Thinks">
+<ol class="feed">
+<!-- thinks -->
+</ol>
+</section>
+</main>
+<footer><a href="plain_text.txt">Plain text version</a><a href="https://github.com/matthewdeanmartin/thinks/commits/main/thinks">Commit history</a><a href="sitemap.xml">Sitemap</a></footer>
 </body>
 </html>

@@ -1,13 +1,13 @@
 # thinks
 
-[Mockup page](https://matthewdeanmartin.github.io/thinks/)
+[Project page and feed](https://matthewdeanmartin.github.io/thinks/)
 
 Minimalist Social Media Experiment...on Github...alternative to Twitter in case it goes sour
 
 To read what I think
 
 - [Thinks Feed](thinks/2022-10-thinks.md)
-- [Commit history](https://github.com/matthewdeanmartin/thinks/commits/main/thinks.md) (click commit hash to see
+- [Commit history](https://github.com/matthewdeanmartin/thinks/commits/main/thinks) (click commit hash to see
   comments on each `think`)
 
 Unadvisedly, I'm putting my `thinks` and the support code that transforms them into friendly html & generates

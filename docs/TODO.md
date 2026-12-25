@@ -1,4 +1,4 @@
-### Feed generator
+### Feed generator (done: `make build`)
 - Turn `thinks.md` into a html file
 - Links to the commit comments
 
